@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayan karmakar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500&family=Noto+Serif+Bengali:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #eaf0ee;
+    --panel: #14383a;
+    --ink: #17282a;
+    --muted: #51666a;
+    --line: #c5d3d0;
+    --accent: #e0a73a;
+    --on-panel: #f2f6f5;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Hind Siliguri", system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.8;
+    font-size: 1.05rem;
+    display: grid;
+    grid-template-columns: minmax(280px, 38%) 1fr;
+    min-height: 100vh;
+  }
+
+  /* বাম পাশ: নাম ও ছবি */
+  .side {
+    background: var(--panel);
+    color: var(--on-panel);
+    padding: 3rem 2.5rem;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid var(--accent);
+    object-fit: cover;
+    background: #28595b;
+    display: block;
+    margin-bottom: 2rem;
+  }
+  .side h1 {
+    font-family: "Noto Serif Bengali", serif;
+    font-weight: 800;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    line-height: 1.25;
+  }
+  .side .tagline {
+    margin-top: 1rem;
+    color: #b9cfcc;
+    max-width: 22rem;
+  }
+  .side nav { display: flex; flex-direction: column; gap: .4rem; }
+  .side nav a {
+    color: var(--on-panel);
+    text-decoration: none;
+    padding: .2rem 0;
+    border-bottom: 1px solid transparent;
+    width: fit-content;
+  }
+  .side nav a:hover { border-bottom-color: var(--accent); }
+
+  /* ডান পাশ: বিষয়বস্তু */
+  main { padding: 4rem clamp(1.5rem, 6vw, 5rem); max-width: 52rem; }
+  section { padding-bottom: 3rem; margin-bottom: 3rem; border-bottom: 1px solid var(--line); }
+  section:last-child { border-bottom: 0; }
+  h2 {
+    font-family: "Noto Serif Bengali", serif;
+    font-weight: 600;
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+  }
+  p + p { margin-top: 1rem; }
+
+  .facts { list-style: none; display: grid; gap: .6rem; }
+  .facts li { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; }
+  .facts span { color: var(--muted); }
+
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: .6rem; }
+  .tags li {
+    border: 1.5px solid var(--panel);
+    padding: .1rem .9rem;
+    border-radius: 999px;
+  }
+
+  .contact a {
+    color: var(--ink);
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+  .contact a:hover { color: var(--panel); }
+
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+  /* mobile */
+  @media (max-width: 780px) {
+    body { grid-template-columns: 1fr; }
+    .side { position: static; height: auto; gap: 2rem; padding: 2.5rem 1.5rem; }
+    .side nav { flex-direction: row; flex-wrap: wrap; gap: 1.2rem; }
+    .facts li { grid-template-columns: 1fr; gap: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header class="side">
+  <div>
+    <!-- নিজের ছবির ফাইলের নাম এখানে বসান, যেমন src="amar-chobi.jpg" -->
+    <img class="photo" src="c:\Users\Asus\OneDrive\Documents\images\Ayan.jpeg" alt="Ayan Karmakar">
+    <h1>Ayan</h1>
+    <p class="tagline">Devoloper,learning new things</p>
+  </div>
+  <nav aria-label="মূল মেনু">
+    <a href="#about">My words</a>
+    <a href="#details">details</a>
+    <a href="#interests">What i love</a>
+    <a href="#contact">contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="about">
+    <h2>My words</h2>
+    <p>I am a dreamer, a learner, and a creator, constantly working to become a better version of myself.</p>
+    <p>Aspiring Full-Stack Developer, AI Enthusiast & Future Entrepreneur—Building innovative websites, software, games and aiming to create my own startup.</p>
+  </section>
+
+  <section id="details">
+    <h2>detailed</h2>
+    <ul class="facts">
+      <li><span>Name</span>Ayan karmakar</li>
+      <li><span>Address</span>Singerkone\kalna,pashim banga</li>
+      <li><span>Education</span>Baidyapur ramkrisna vidyapith</li>
+      <li><span>Languages</span>Bangla,English,Hindi</li>
+      <li><span>parents name</span>Ranjit karmakar,Tanusree karmakar</li>
+      <li><span>sibling</span>Araddhya karmakar</li>
+      <li><span>Born</span>16 may 2008,kalna</li>
+    </ul>
+  </section>
+
+  <section id="interests">
+    <h2>What i love</h2>
+    <ul class="tags">
+      <li>story writing</li>
+      <li>learning skills</li>
+      <li>development</li>
+      <li>listening to songs</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>contact</h2>
+    <p>email: <a href="mailto:karmakarayan055@email.com">karmakarayan055@email.com</a></p>
+    <p>facebook: <a href="https://facebook.com/" target="_blank" rel="noopener">Ayan karmakar</a></p>
+  </section>
+</main>
+
+</body>
+</html>
